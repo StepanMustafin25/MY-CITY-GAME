@@ -1,0 +1,11 @@
+@import "tailwindcss";
+body{margin:0;font-family:Nunito,"Segoe UI",system-ui,sans-serif;background:#a9cbd3;color:#2f3e33}
+button{cursor:pointer;border-radius:10px;padding:6px 12px;background:#efe6d2;font-weight:700;white-space:nowrap}
+button.on{background:#4f7d55;color:#fff}
+.weather-0{background:radial-gradient(circle at 85% 0,#ffe59a66,transparent 45%)}
+.weather-1{background:repeating-linear-gradient(105deg,transparent 0 13px,#dcefff66 13px 14px,transparent 14px 29px);background-size:200px 200px;animation:rain .5s linear infinite}
+.weather-2{background-image:radial-gradient(#fff 2px,transparent 3px),radial-gradient(#fff 1.5px,transparent 2.5px);background-size:90px 90px,60px 60px;animation:snow 6s linear infinite}
+.weather-3{background:#7d8a9522}
+@keyframes rain{to{background-position:-54px 200px}}
+@keyframes snow{to{background-position:90px 180px,-60px 240px}}
+@media (prefers-reduced-motion:reduce){.weather-1,.weather-2{animation:none}}
